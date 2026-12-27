@@ -1,0 +1,4 @@
+name: social_publishing_approval_standby
+title: Keep approval cards from expiring undecided
+description: Keep scheduled social posts and watch-generated approvals on time when each action needs the user approval card, by warning before each card, queueing watch-detected approvals into one pending list, verifying each approved action actually landed, telling platform held items apart from write failures, falling back to manual verification when an automated check cannot be verified, and recovering expired, interrupted or write failed cards cleanly, holding new cards after a decline until the user confirms continuing, auditing a watch job body that still fires cards on detection, and sending one complete body change proposal when silence keeps that loop running, and by stopping every watch job itself on a global stop or reset and resuming only the watch the user names.
+category: Business
